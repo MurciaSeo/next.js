@@ -1,0 +1,21 @@
+# Manifiesto de la aplicación con menú para Flipper Zero
+
+App(
+    appid="app_con_menu",
+    name="App Con Menu",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="app_con_menu",
+    requires=[
+        "gui",
+        "notification",
+        "storage",
+        "dialogs",
+    ],
+    stack_size=4 * 1024,  # Stack más grande para app compleja
+    fap_icon="icons/menu_icon_10x10.png",
+    fap_category="Tools",
+    fap_author="Tu Nombre",
+    fap_version="1.0.0",
+    fap_description="Aplicación avanzada con menú, almacenamiento y múltiples vistas",
+    order=11,
+)

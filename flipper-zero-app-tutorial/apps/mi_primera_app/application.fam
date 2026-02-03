@@ -1,0 +1,64 @@
+# Archivo de manifiesto de la aplicación para Flipper Zero
+# Este archivo define los metadatos y configuración de la aplicación FAP
+
+App(
+    # Identificador único de la aplicación (sin espacios, solo letras, números y guiones bajos)
+    appid="mi_primera_app",
+    
+    # Nombre que se mostrará en el menú del Flipper
+    name="Mi Primera App",
+    
+    # Tipo de aplicación:
+    # - FlipperAppType.EXTERNAL: Aplicación externa (FAP) que se carga desde la SD
+    # - FlipperAppType.PLUGIN: Plugin para extender funcionalidad
+    # - FlipperAppType.DEBUG: Herramientas de depuración
+    # - FlipperAppType.ARCHIVE: Incluida en el archivo de firmware
+    # - FlipperAppType.SETTINGS: Aplicación de configuración
+    # - FlipperAppType.SYSTEM: Aplicación del sistema
+    apptype=FlipperAppType.EXTERNAL,
+    
+    # Función de entrada de la aplicación (debe coincidir con el nombre en el código C)
+    entry_point="mi_primera_app",
+    
+    # Dependencias del sistema que necesita la aplicación
+    requires=[
+        "gui",           # Interfaz gráfica
+        "notification",  # Sistema de notificaciones
+    ],
+    
+    # Tamaño del stack en bytes (ajustar según necesidades)
+    # 2KB es generalmente suficiente para apps simples
+    stack_size=2 * 1024,
+    
+    # Icono de la aplicación (10x10 píxeles, formato PNG en blanco y negro)
+    # Si no existe, la app usará un icono por defecto
+    fap_icon="icons/app_icon_10x10.png",
+    
+    # Categoría donde aparecerá la app en el menú
+    # Opciones: "Sub-GHz", "RFID", "NFC", "Infrared", "GPIO", "iButton", "Tools", "Games"
+    fap_category="Tools",
+    
+    # Información del autor
+    fap_author="Tu Nombre",
+    
+    # Versión de la aplicación (formato semántico recomendado)
+    fap_version="1.0.0",
+    
+    # Descripción breve de la aplicación
+    fap_description="Mi primera aplicación para Flipper Zero - Tutorial básico",
+    
+    # Icono para el menú (opcional, diferente del icono de la app)
+    # fap_icon_assets="icons",
+    
+    # Recursos adicionales a incluir (archivos de datos, imágenes, etc.)
+    # fap_resources="resources",
+    
+    # Librerías externas opcionales
+    # fap_libs=["assets"],
+    
+    # URL del repositorio o página web del proyecto (opcional)
+    # fap_weburl="https://github.com/tu-usuario/mi-primera-app",
+    
+    # Orden de aparición en el menú (menor = más arriba)
+    order=10,
+)
