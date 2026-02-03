@@ -1,0 +1,13 @@
+App(
+    appid="contador_storage",
+    name="Contador con Storage",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="contador_storage_app",
+    stack_size=2 * 1024,
+    fap_category="Misc",
+    fap_icon="contador_10px.png",
+    fap_description="Ejemplo de uso de almacenamiento en Flipper Zero",
+    fap_author="TuNombre",
+    fap_version="1.0",
+    requires=["storage"],
+)

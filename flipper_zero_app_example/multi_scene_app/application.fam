@@ -1,0 +1,12 @@
+App(
+    appid="multi_scene_app",
+    name="App Multi-Escena",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="multi_scene_app",
+    stack_size=4 * 1024,
+    fap_category="Misc",
+    fap_icon="multi_scene_10px.png",
+    fap_description="Ejemplo de aplicación con múltiples escenas y navegación",
+    fap_author="TuNombre",
+    fap_version="1.0",
+)

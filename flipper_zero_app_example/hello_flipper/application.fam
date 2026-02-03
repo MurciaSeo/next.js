@@ -1,0 +1,13 @@
+App(
+    appid="hello_flipper",
+    name="Hello Flipper",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="hello_flipper_app",
+    stack_size=2 * 1024,
+    fap_category="Misc",
+    fap_icon="hello_flipper_10px.png",
+    fap_description="Aplicación de ejemplo para aprender a desarrollar en Flipper Zero",
+    fap_author="TuNombre",
+    fap_version="1.0",
+    fap_icon_assets="icons",
+)
